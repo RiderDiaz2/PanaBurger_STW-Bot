@@ -16,8 +16,8 @@
      de una función serverless que guarde el token en el servidor.
      ========================================================= */
   const TELEGRAM_CONFIG = {
-    BOT_TOKEN: "8834044837:AAGRql_eNLuvW2Fx04muj5rPvQGaUmOkefc",
-    CHAT_ID: "-1004458484097",
+    BOT_TOKEN: "...",
+    CHAT_ID: "...",
   };
 
   /* ---------- Referencias del DOM ---------- */
